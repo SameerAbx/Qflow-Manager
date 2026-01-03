@@ -1,0 +1,5 @@
+{
+  "name": "Q-Flow: AI Smart Queue Manager",
+  "description": "A high-performance queue management system that uses Gemini AI to predict appointment times based on historical data and provides timely alerts for upcoming slots.",
+  "requestFramePermissions": []
+}
